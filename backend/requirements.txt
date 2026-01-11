@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+openai
+deep-translator==1.11.4
+langdetect
+requests
